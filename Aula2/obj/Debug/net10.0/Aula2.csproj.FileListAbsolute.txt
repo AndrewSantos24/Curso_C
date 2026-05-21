@@ -12,3 +12,4 @@ C:\Users\Andrew Santos\Documents\Estudos\C++\Curso_C\Aula2\obj\Debug\net10.0\ref
 C:\Users\Andrew Santos\Documents\Estudos\C++\Curso_C\Aula2\obj\Debug\net10.0\Aula2.pdb
 C:\Users\Andrew Santos\Documents\Estudos\C++\Curso_C\Aula2\obj\Debug\net10.0\Aula2.genruntimeconfig.cache
 C:\Users\Andrew Santos\Documents\Estudos\C++\Curso_C\Aula2\obj\Debug\net10.0\ref\Aula2.dll
+C:\Users\Andrew Santos\Documents\Estudos\C++\Curso_C\Aula2\obj\Debug\net10.0\Aula2.sourcelink.json
